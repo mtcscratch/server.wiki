@@ -70,7 +70,7 @@ Clears a user's payment history.
 **OnFail:** _json object => {"Error": "error-produced"}_
 
 ### GET /api/v1/verifyLoginIntegrity/:username/:apiKey
-**Example: ** _/api/v1/verifyLoginIntegrity/EncloTester/myapikey_
+**Example:** _/api/v1/verifyLoginIntegrity/EncloTester/myapikey_
 
 Boolean that checks if the api key corresponds with a username
 
