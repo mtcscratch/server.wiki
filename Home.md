@@ -1,0 +1,1 @@
+_Welcome to the Mattcoin API wiki_
