@@ -134,7 +134,9 @@ function get(url){
 }
 ```
 You will need this NPM library aswell: https://www.npmjs.com/package/request
-(use npm i request)
+```bash
+npm install request
+```
 
 **Example:**
 ```js
