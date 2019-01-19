@@ -1,4 +1,5 @@
-
+## The Payment API
+_Notice: Everything is case sensitive, including scratch usernames_
 
 ### GET /api/v1/loginGetCode/:username
 **Example:** _/api/v1/loginGetCode/enclotester_
@@ -136,7 +137,7 @@ You will need this NPM library aswell: https://www.npmjs.com/package/request
 **Example:**
 ```js
 async function getAuthCode(){
-    const authCode = await get("https://mattcoin.now.sh/api/v1/loginGetCode/enclotester")
+    const authCode = await get("https://mattcoin.now.sh/api/v1/loginGetCode/EncloTester")
     console.log(authCode)
 }
 
