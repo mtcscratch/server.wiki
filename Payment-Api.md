@@ -80,6 +80,7 @@ Boolean that checks if the api key corresponds with a username
 
 **OnFail:** _json object => {"Error": "error-produced"}_
 
+### Whats this?
 
 This api is for making payments on Mattcoin programatically, you will need to know how to use post requests. These functions might come to use:
 ```js
