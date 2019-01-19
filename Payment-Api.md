@@ -129,5 +129,5 @@ function get(url){
 	})
 }
 ```
-You will need this NPM library: https://www.npmjs.com/package/request
+You will need this NPM library aswell: https://www.npmjs.com/package/request
 
