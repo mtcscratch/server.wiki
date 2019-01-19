@@ -87,6 +87,7 @@ Boolean that checks if the api key corresponds with a username
 
 This api is for making payments on Mattcoin programatically, you will need to know how to make HTTP requests. These functions might come to use (everything is nodejs):
 ```js
+const request = require('request');
 
 function post(url, jsonObject){
 	return new Promise(function(resolve, reject){
@@ -133,6 +134,7 @@ function get(url){
 }
 ```
 You will need this NPM library aswell: https://www.npmjs.com/package/request
+(use npm i request)
 
 **Example:**
 ```js
