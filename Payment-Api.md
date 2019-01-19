@@ -1,3 +1,5 @@
+
+
 ### GET /api/v1/loginGetCode/:username
 **Example:** _/api/v1/loginGetCode/enclotester_
 
@@ -79,5 +81,52 @@ Boolean that checks if the api key corresponds with a username
 **OnFail:** _json object => {"Error": "error-produced"}_
 
 
+This api is for making payments on Mattcoin programatically, you will need to know how to use post requests. These functions might come to use:
+```js
 
+function post(url, jsonObject){
+	return new Promise(function(resolve, reject){
+		var options = {
+			
+			uri: url,
+
+			method: 'POST',
+
+			json: jsonObject
+		};
+
+		request(options, function (error, response, body) {
+			
+			if (!error) {
+			
+				resolve(response.body);
+			}else{
+
+				reject(error)
+			}
+		});
+	})
+}
+
+function get(url){
+	return new Promise(function(resolve, reject){
+		let object = {};
+		request(
+		    { uri: url },
+		    
+			    function(error, response, body) {
+
+	       			if (!error) {
+	
+						resolve(JSON.parse(response.body))
+					}else{
+
+						reject(error)
+					}
+				}
+			);
+	})
+}
+```
+You will need this NPM library: https://www.npmjs.com/package/request
 
