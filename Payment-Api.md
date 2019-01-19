@@ -138,7 +138,8 @@ You will need this NPM library aswell: https://www.npmjs.com/package/request
 async function getAuthCode(){
     const authCode = await get("https://mattcoin.now.sh/api/v1/loginGetCode/enclotester")
     console.log(authCode)
-
 }
+
+getAuthCode()
 
 ```
