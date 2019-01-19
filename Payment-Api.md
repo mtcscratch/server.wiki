@@ -85,7 +85,7 @@ Boolean that checks if the api key corresponds with a username
 
 ## How to use this
 
-This api is for making payments on Mattcoin programatically, you will need to know how to make HTTP requests. These functions might come to use:
+This api is for making payments on Mattcoin programatically, you will need to know how to make HTTP requests. These functions might come to use (everything is nodejs):
 ```js
 
 function post(url, jsonObject){
