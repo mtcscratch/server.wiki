@@ -3,7 +3,9 @@
 ### GET /api/v1/loginGetCode/:username
 **Example:** _/api/v1/loginGetCode/enclotester_
 
-**Returns:** A string code that is valid for 15 minutes to post in this project: https://scratch.mit.edu/projects/277404510/ 
+**OnSuccess:** _json object => {"authCode": "string-containing-authcode-to-comment-on-mattcoin-verification-project"}_
+
+**OnFail:** _json object => {"Error": "error-produced"}_
 
 
 ### POST /api/v1/login/
@@ -82,7 +84,7 @@ Boolean that checks if the api key corresponds with a username
 
 ### Whats this?
 
-This api is for making payments on Mattcoin programatically, you will need to know how to use post requests. These functions might come to use:
+This api is for making payments on Mattcoin programatically, you will need to know how to make HTTP requests. These functions might come to use:
 ```js
 
 function post(url, jsonObject){
@@ -131,3 +133,12 @@ function get(url){
 ```
 You will need this NPM library aswell: https://www.npmjs.com/package/request
 
+**Example:**
+```js
+async function getAuthCode(){
+    const authCode = await get("https://mattcoin.now.sh/api/v1/loginGetCode/enclotester")
+    console.log(authCode)
+
+}
+
+```
