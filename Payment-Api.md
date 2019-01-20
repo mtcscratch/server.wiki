@@ -56,7 +56,7 @@ Will get basic user data, including balance among other things
 
 ### POST /api/v1/act/pay/
 
-**Accepts:** _json object => {"username": "your-username", "topay":"the-user-you-are-paying", "amount": "the-amount-you-are-paying", "message": "the-message-the-payment-will-contain"}_
+**Accepts:** _json object => {"username": "your-username", "apiKey": "your-api-key", "topay":"the-user-you-are-paying", "amount": "the-amount-you-are-paying", "message": "the-message-the-payment-will-contain"}_
 
 Pays a user, returns an error if the payment is unsuccessful
 
